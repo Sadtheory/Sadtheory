@@ -5,7 +5,7 @@ I'm a Computing in Science student at the University of Hamburg, graduating in M
 Since December 2026 I've been working as a working student at HPP Architekten, developing an AI agent for automated bill of quantities (LV) creation with Python, LangChain and Claude. I work agentically with Claude Code every day, at work and on my own projects.
 
 **Recent projects:**
-- [**Zugkraft**](https://github.com/Sadtheory/zugkraft): a web app for training chess opening repertoires with spaced repetition (FSRS), connected to Lichess. Built with TypeScript, Svelte 5 and Vite, tested with Vitest and Playwright, deployed on Railway, developed with Claude Code.
+- [**Zugkraft**](https://github.com/Sadtheory/zugkraft): a web app for training chess opening repertoires with spaced repetition (FSRS), connected to Lichess. Built with TypeScript, Svelte 5 and Vite, tested with Vitest and Playwright, developed with Claude Code. [**Try it live**](https://zugkraft-production.up.railway.app/)
 - [**Anderson localization**](https://github.com/Sadtheory/anderson-localization): numerical study of Anderson localization in a 1D tight-binding chain (Python).
 
 **What I'm focused on:**
