@@ -6,6 +6,7 @@ Since November 2026 I've been working as a working student at HPP Architekten, d
 
 **Recent projects:**
 - [**Zugkraft**](https://github.com/Sadtheory/zugkraft): a web app for training chess opening repertoires with spaced repetition (FSRS), connected to Lichess. Built with TypeScript, Svelte 5 and Vite, tested with Vitest and Playwright, developed with Claude Code. [**Try it live**](https://zugkraft-production.up.railway.app/)
+- [**Schlagkraft**](https://github.com/Sadtheory/schlagkraft): a web app that analyses your chess games with Stockfish in the browser, compares your strengths and weaknesses with equally strong players and builds a weekly training plan. Built with TypeScript and Svelte 5. [**Try it live**](https://sadtheory.github.io/schlagkraft/)
 - [**Anderson localization**](https://github.com/Sadtheory/anderson-localization): numerical study of Anderson localization in a 1D tight-binding chain (Python).
 
 **What I'm focused on:**
